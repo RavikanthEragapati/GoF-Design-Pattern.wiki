@@ -8,9 +8,15 @@ GoF-Design-Pattern is a repo with java implementation of each pattern - for peop
     <th colspan="3">Purpose</th>
   </tr>
   <tr>
-    <th style="background-color: #ffffcc;"><a href="https://github.com/RavikanthEragapati/GoF-Design-Pattern/wiki/1.-Creational">Creational</a></th>
-    <th style="background-color: #ccf5ff;">Structural</th>
-    <th style="background-color: #ccffcc;">Behavioral</th>
+    <th style="background-color: #ffffcc;">
+        <a href="https://github.com/RavikanthEragapati/GoF-Design-Pattern/wiki/1.-Creational">Creational</a>
+    </th>
+    <th style="background-color: #ccf5ff;">
+        <a href="https://github.com/RavikanthEragapati/GoF-Design-Pattern/wiki/2.-Structural">Structural</a>
+    </th>
+    <th style="background-color: #ccffcc;">
+        <a href="https://github.com/RavikanthEragapati/GoF-Design-Pattern/wiki/3.-Behavioral">Behavioral</a>
+    </th>
   </tr>
   <tr>
     <th rowspan="2">Scope</th>
