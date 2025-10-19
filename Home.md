@@ -8,7 +8,7 @@ GoF-Design-Pattern is a repo with java implementation of each pattern - for peop
     <th colspan="3">Purpose</th>
   </tr>
   <tr>
-    <th style="background-color: #ffffcc;">Creational</th>
+    <th style="background-color: #ffffcc;"><a href="https://github.com/RavikanthEragapati/GoF-Design-Pattern/wiki/1.-Creational">Creational</a></th>
     <th style="background-color: #ccf5ff;">Structural</th>
     <th style="background-color: #ccffcc;">Behavioral</th>
   </tr>
